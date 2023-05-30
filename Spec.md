@@ -15,5 +15,6 @@ Tech Stack:
 Feature:
 * Base CRUD
 * Fetch salary data from Google Excel
+  * Cron Job
 * Analyze API - Data visualization
 * Offset Pagination
