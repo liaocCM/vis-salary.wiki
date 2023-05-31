@@ -1,20 +1,31 @@
 Tech Stack:
-* Backend - Golang
-* Frontend - React
-  * Vite
-  * Observable API - infinite scroll
+* Backend - Golang (GIN)
+* Frontend - Typescript (React)
+  * Vite / SWR
 * DB - Postgres
-* Cache - Redis
-* Docker / Docker compose
-  * GUI - Portainer/Docker Desktop
-  * WSL 2 
+* Cache - Redis / Memcached
+* MQ - activeMQ/rabbitMQ/kafka - To be check
+* Deployment - Docker compose
+  * GUI - Portainer / Docker Desktop
+  * WSL 2 (for windows)
 * AWS
   * RDS
   * EC2
+* Monitoring - To be check
+* Data source fetching- To be check 
 
 Feature:
 * Base CRUD
 * Fetch salary data from Google Excel
-  * Cron Job
+  * export from webpage or Data Scraping
+  * Run script as a cron job
 * Analyze API - Data visualization
-* Offset Pagination
+* Two types of pagination API for frontend to implement `infinite scrolling`
+  * classical pagination
+  * offset pagination
+* User Subscription - consider adding a notification service
+
+Considering :
+* `Service/DB load balancing`
+* `Service/DB High availability (HA)`
+* `DB Read/Write Splitting`
